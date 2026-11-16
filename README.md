@@ -1,6 +1,6 @@
 # rafiki: your spiritual Lorcana deck guide
 
-[![license](https://img.shields.io/badge/license-BSD-3)](LICENSE.md)
+[![License](https://badgen.net/static/license/BSD/ab2b29?icon=freebsd)](LICENSE.md)
 
 ![sagacious monkey](rafiki.png)
 
